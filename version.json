@@ -1,5 +1,5 @@
 {
-  "versionCode": 30,
+  "versionCode": 29,
   "versionName": "1.0.28",
   "notes": "本次更新：\n1. 新增右侧竖向进度条，提词时随时能看到播到哪了；\n2. 设置盘更简洁，按钮可以长按自由拖动换位置；\n3. 新增版本更新提醒，以后有新版打开 App 就会弹窗，点「下载更新」直接升级。",
   "apkUrl": "https://github.com/zhouwentaolen-max/teleprompter-updates/releases/download/v1.0.28/teleprompter-v1.0.28.apk"

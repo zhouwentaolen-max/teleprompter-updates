@@ -1,0 +1,6 @@
+{
+  "versionCode": 29,
+  "versionName": "1.0.28",
+  "notes": "本次更新：新增版本更新提醒。以后发布新版本时，打开 App 就会弹出公告，点「下载更新」即可升级，不用再等别人转发安装包。",
+  "apkUrl": "https://github.com/zhouwentaolen-max/teleprompter-updates/releases/download/v1.0.28/teleprompter-v1.0.28.apk"
+}

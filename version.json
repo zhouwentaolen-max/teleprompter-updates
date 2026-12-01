@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.36",
-  "notes": "本次更新：\n1. 更新语音跟读功能；\n2. 新增win版本，并修改了一些操作逻辑；\n3. 增加查找功能；\n4. 修复竖屏题词滚动逻辑。",
-  "apkUrl": "https://github.com/zhouwentaolen-max/teleprompter-updates/releases/download/v1.0.36/teleprompter-v1.0.36.apk"
+  "versionCode": 38,
+  "versionName": "1.0.37",
+  "notes": "本次更新：\n1. 公告改走双通道，没连 VPN 也能收到新版公告；\n2. 公告里新增「立即更新」按钮，点之前先帮你试连下载服务器，连不上会提醒你先连科学上网；\n3. Windows 版新增「台词区宽度」：文字居中收窄，眼睛不用整屏左右跑。",
+  "apkUrl": "https://github.com/zhouwentaolen-max/teleprompter-updates/releases/download/v1.0.37/teleprompter-v1.0.37.apk"
 }

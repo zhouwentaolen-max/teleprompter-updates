@@ -1,21 +1,9 @@
 {
   "v": 1,
-  "updated": "2026-12-01T12:06:13.724Z",
+  "updated": "2026-12-01T12:22:34.926Z",
   "accounts": [
     {
       "h": "b45416b00d5cf822125920fad4998b9e418bac1901b53156ea12525078491249",
-      "b": 0
-    },
-    {
-      "h": "36251f63b3620fc0ffaf61d55192f1845e3d51c7bef9a2eb7fdc875b73277dda",
-      "b": 0
-    },
-    {
-      "h": "02597bfb7911804c5c0b868c24e98fd4a983defd607cd19117af0bd3e279a7af",
-      "b": 0
-    },
-    {
-      "h": "8edaeacd9f3bc4043015fa78c10506f404ea52dd2bfee7ace3ee8cdb4473a9d0",
       "b": 0
     }
   ]

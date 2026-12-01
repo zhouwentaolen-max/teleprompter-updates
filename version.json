@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "1.0.35",
-  "notes": "本次更新：\n1. 更新语音跟读：滚动更平滑，读到哪一行就跟到哪一行，贴着红线走，不再整句往前跳；\n2. 新增 Windows 电脑版：双击就能用，不用打开浏览器，内置离线中文语音包；电脑版操作微调——播放时只能按住鼠标拖动（防误碰滚轮），暂停时可以用滚轮上下看稿；\n3. 新增查找功能：稿子再长，输入词或句子就能直接跳到那一段；\n4. 修复拖动稿子时会选中文字的问题。",
-  "apkUrl": "https://github.com/zhouwentaolen-max/teleprompter-updates/releases/download/v1.0.35/teleprompter-v1.0.35.apk"
+  "versionCode": 37,
+  "versionName": "1.0.36",
+  "notes": "本次更新：\n1. 更新语音跟读功能；\n2. 新增win版本，并修改了一些操作逻辑；\n3. 增加查找功能；\n4. 修复竖屏题词滚动逻辑。",
+  "apkUrl": "https://github.com/zhouwentaolen-max/teleprompter-updates/releases/download/v1.0.36/teleprompter-v1.0.36.apk"
 }
